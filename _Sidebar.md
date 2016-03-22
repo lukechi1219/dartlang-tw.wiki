@@ -1,2 +1,2 @@
-[Home](/)
-* [sample todomvc polymer](/sample-todomvc-polymer)
+[Home](.)
+* [sample todomvc polymer](sample-todomvc-polymer)
