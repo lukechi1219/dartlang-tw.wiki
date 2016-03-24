@@ -27,3 +27,6 @@ https://www.dartlang.org/dart-by-example/
 https://www.dartlang.org/dart-tips/
 https://www.dartlang.org/articles/
 https://www.dartlang.org/slides/
+
+**= 中文資源 =** <br/>
+http://dart.hanguokai.com/
