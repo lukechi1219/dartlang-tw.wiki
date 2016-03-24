@@ -23,10 +23,18 @@ https://www.dartlang.org/docs/tutorials/using-polymer/ <br/>
 https://www.dartlang.org/docs/tutorials/fetchdata/ <br/>
 https://www.dartlang.org/docs/tutorials/futures/ <br/>
 
-https://www.dartlang.org/dart-by-example/
-https://www.dartlang.org/dart-tips/
-https://www.dartlang.org/articles/
-https://www.dartlang.org/slides/
+https://www.dartlang.org/dart-by-example/ <br/>
+https://www.dartlang.org/dart-tips/ <br/>
+https://www.dartlang.org/articles/ <br/>
+https://www.dartlang.org/slides/ <br/>
 
 **= 中文資源 =** <br/>
-http://dart.hanguokai.com/
+http://www.dartlang.cc/ <br/>
+http://dart.hanguokai.com/ <br/>
+https://www.blackglory.me/straightforward-dart/ <br/>
+http://limitedcode.blogspot.com/2014/12/dart-google-dart.html <br/>
+https://www.pigo.idv.tw/archives/1885 <br/>
+http://bigone2000.pixnet.net/blog/category/2759679 <br/>
+
+http://www.psmonkey.org/
+
