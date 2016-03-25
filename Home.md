@@ -5,6 +5,20 @@
 ## Who uses Dart
 http://www.dartlang.cc/community/who-uses-dart.html
 
+http://blog.sethladd.com/2012/10/9-dart-myths-debunked.html
+
+http://blog.stablekernel.com/dart-google-language
+
+khoomeister/why-or-why-not-dart.md <br/>
+https://gist.github.com/khoomeister/4976475
+
+http://shailen.github.io/blog/2012/11/12/why-use-dart/
+
+http://news.dartlang.org/2013/04/why-blossom-is-switching-to-dart.html
+
+### compare
+http://vschart.com/compare/dart-programming-language/vs/ruby-on-rails
+
 ### resources
 
 https://github.com/dart-lang/
