@@ -30,7 +30,66 @@ html code
 
 What is Mixin?
 
-ref: http://blog.sethladd.com/2013/03/first-look-at-dart-mixins.html
+ref: <br/>
+ http://blog.sethladd.com/2013/03/first-look-at-dart-mixins.html <br/>
+ https://www.dartlang.org/articles/mixins/ <br/>
+
+You can use mixins to help inject behavior into your classes without using inheritance. Use a mixin when you have shared functionality that doesn't fit well in a is-a relationship.
+
+Restrictions on mixin definitions include:
+ 1. Must not declare a constructor
+ 1. Superclass is Object
+ 1. Contains no calls to super
+
+Mixin 实质上是利用语言特性（比如 Ruby 的 include 语法、Python 的多重继承）来更简洁地实现组合模式。<br/>
+ref: https://www.zhihu.com/question/20778853
+
+Dart considers a mixin as the delta between a subclass and its superclass. That is, every time you define an is-a relationship with the extends keyword, you are really defining a delta between the new class and its parent class. In other words, a subclass definition is like a mixin definition.
+
+Given that short description, it should come as no surprise that an abstract class (with a few restrictions) is itself a mixin. Here is an example of a Persistance mixin:
+
+`````
+ abstract class Persistence {  
+  void save(String filename) {  
+   print('saving the object as ${toJson()}');  
+  }      
+  void load(String filename) {  
+   print('loading from $filename');  
+  }  
+  Object toJson();  
+ }  
+`````
+
+`````
+ abstract class Warrior extends Object with Persistence {  
+  fight(Warrior other) {  
+   // ...  
+  }  
+ }  
+   
+ class Ninja extends Warrior {  
+  Map toJson() {  
+   return {'throwing_stars': true};  
+  }  
+ }  
+   
+ class Zombie extends Warrior {  
+  Map toJson() {  
+   return {'eats_brains': true};  
+  }  
+ } 
+`````
+
+`````
+ main() {  
+  var ninja = new Ninja();  
+  ninja.save('warriors.txt');  
+    
+  var zombie = new Zombie();  
+  zombie.save('warriors.txt');  
+ } 
+`````
+
 
 ***
 
