@@ -24,6 +24,7 @@ html code
 <input is="td-input" id="edit" class="edit" value="{{item.title::input}}" hidden="{{!editing}}">
 `````
 
+***
 
 `````
   TodoInput.created() : super.created() {
@@ -32,6 +33,9 @@ html code
 `````
 
 polymerCreated();
+
+ref: http://blog.butlermatt.me/2013/10/new-dart-and-polymer-update-0-8-5-1_r28990/
+
 
 ...
 
