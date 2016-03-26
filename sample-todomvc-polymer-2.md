@@ -1,3 +1,5 @@
+Page Description
+
 ***
 in ***td_item.dart***
 
@@ -12,6 +14,8 @@ We propose adding an @HtmlImport annotation that indicates that Dart is interest
 During development time, the annotation behaves as a static initializer that dynamically injects the HTML import to the page. <br/>
 For deployment, a transformer will be used to eliminate the dynamic injection of HTML imports and replace them with actual inlined HTML code.
 
+***
+
 `````
 @PolymerRegister('todo-item', extendsTag: 'li')
 class TodoItem extends LIElement with PolymerMixin, PolymerBase, JsProxy {
@@ -20,6 +24,8 @@ class TodoItem extends LIElement with PolymerMixin, PolymerBase, JsProxy {
 JsProxy: ...
 
 LIElement (is not LiElemtnt)
+
+***
 
 `````
   @property
@@ -68,14 +74,5 @@ in ***td_item.html*** define \<dom-module name="td-item">
 
 ***
 
-in ***td_todos.html*** 
+To Be Continued...
 
-loop custom tag "td-item" with ***\<template id="todo-repeat" is="dom-repeat" items="{{items}}">***
-
-`````
-    <ul id="todo-list">
-      <template id="todo-repeat" is="dom-repeat" items="{{items}}">
-        <li is="td-item" item="{{item}}"></li>
-      </template>
-    </ul>
-`````
