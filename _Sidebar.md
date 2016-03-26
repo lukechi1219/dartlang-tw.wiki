@@ -1,2 +1,6 @@
 [Home](.)
-* [sample todomvc polymer](sample-todomvc-polymer)
+* [sample todomvc polymer 1](sample-todomvc-polymer-1)
+* [sample todomvc polymer 2](sample-todomvc-polymer-2)
+* [sample todomvc polymer 3](sample-todomvc-polymer-3)
+* [sample todomvc polymer 4](sample-todomvc-polymer-4)
+* [sample todomvc polymer 5](sample-todomvc-polymer-5)
