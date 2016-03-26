@@ -93,11 +93,30 @@ Given that short description, it should come as no surprise that an abstract cla
 
 ***
 
-PolymerMixin
+PolymerMixin: define polymerCreated()
+
+`````
+/// Basic api for re-using the polymer js prototypes.
+@jsProxyReflectable
+abstract class PolymerMixin implements CustomElementProxyMixin {
+  JsObject _proxy;
+
+  JsObject get jsElement {
+    if (_proxy == null) {
+      _proxy = new JsObject.fromBrowserObject(this);
+    }
+    return _proxy;
+  }
+
+  void polymerCreated() {
+    jsElement.callMethod('originalPolymerCreatedCallback');
+  }
+}
+`````
 
 ***
 
-PolymerBase 
+PolymerBase: A mixin to make it easier to interoperate with Polymer JS elements.
 
 ***
 
