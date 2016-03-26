@@ -24,6 +24,17 @@ html code
 <input is="td-input" id="edit" class="edit" value="{{item.title::input}}" hidden="{{!editing}}">
 `````
 
+
+`````
+  TodoInput.created() : super.created() {
+    polymerCreated();
+  }
+`````
+
+polymerCreated();
+
+...
+
 ***
 in ***td_item.dart***
 
@@ -37,6 +48,42 @@ ref: https://github.com/dart-lang/polymer-dart/wiki/dart-to-html-imports
 We propose adding an @HtmlImport annotation that indicates that Dart is interested in loading HTML code. <br/>
 During development time, the annotation behaves as a static initializer that dynamically injects the HTML import to the page. <br/>
 For deployment, a transformer will be used to eliminate the dynamic injection of HTML imports and replace them with actual inlined HTML code.
+
+`````
+@PolymerRegister('todo-item', extendsTag: 'li')
+class TodoItem extends LIElement with PolymerMixin, PolymerBase, JsProxy {
+`````
+
+JsProxy: ...
+
+LIElement (is not LiElemtnt)
+
+`````
+  @property
+  bool editing = false;
+`````
+
+@property
+
+`````
+  // Need to notify parent when we modify the item, since whether its completed
+  // or not affects its visibility based on the current filter.
+  @Property(notify: true)
+  Todo item;
+`````
+
+@Property(notify: true)
+
+...
+
+`````
+  @Property(computed: 'getClassString(editing, item.completed)')
+  String classString;
+`````
+
+@Property(computed: '...')
+
+...
 
 ***
 
