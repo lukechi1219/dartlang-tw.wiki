@@ -103,7 +103,9 @@ in ***td_item.html*** define \<dom-module name="td-item">
 
 Dart note: You can annotate methods with @reflectable in order to make them available via reflection.
 
-ref: http://stackoverflow.com/questions/33113659/what-is-the-purpose-of-reflectable-in-polymer-dart-1-0-0
+ref: <br/>
+https://pub.dartlang.org/packages/reflectable <br/>
+http://stackoverflow.com/questions/33113659/what-is-the-purpose-of-reflectable-in-polymer-dart-1-0-0 <br/>
 
 without the @reflectable annotation the tree shaker will throw away all the meta data needed by polymer. Polymer uses https://pub.dartlang.org/packages/reflectable to allow it to use a limited amount of reflection without bloating the code size too much.
 
