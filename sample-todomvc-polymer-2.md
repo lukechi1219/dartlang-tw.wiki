@@ -4,8 +4,8 @@ Page Description
 in ***td_item.dart***
 
 `````
-@HtmlImport('td_item.html')<br/>
-library todomvc.td_item;<br/>
+@HtmlImport('td_item.html')
+library todomvc.td_item;
 `````
 
 ref: https://github.com/dart-lang/polymer-dart/wiki/dart-to-html-imports
