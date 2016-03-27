@@ -152,4 +152,4 @@ class MyElement extends DivElement with Polymer, Observable {
 
 ***
 
-To Be Continued...
+[sample todomvc polymer 2](sample-todomvc-polymer-2)
