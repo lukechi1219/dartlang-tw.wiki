@@ -1,3 +1,9 @@
+
+http://blog.sethladd.com/2012/08/running-dart-in-cloud-with-heroku.html
+https://github.com/igrigorik/heroku-buildpack-dart
+
+https://dart-lang.github.io/server/codelab/
+
 **Routing requests based on URL patterns**
 
 Use the route Pub package, and associate callbacks with URL patterns.
