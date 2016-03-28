@@ -1,6 +1,6 @@
 https://dart-lang.github.io/server/codelab/
 
-A server-side microframework for the Dart platform <br/>
+A server-side microframework for the Dart platform  (similar to Ruby on Rails) <br/>
 http://redstonedart.org/
 
 https://github.com/drails-dart
