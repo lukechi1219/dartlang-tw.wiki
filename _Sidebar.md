@@ -6,7 +6,7 @@
 * Seth Ladd's Dart 專欄
  * [Part 1 Variables in Dart](Part-1%3A-Variables-in-Dart)
  * [Part 2 Functions in Dart](Part-2%3A-Functions-in-Dart)
- * [Part 3 Lists and arrays in Dart](Part-3%3A-Lists-and-arrays-in-Dart)
+ * [Part 3 Lists, arrays in Dart](Part-3%3A-Lists-and-arrays-in-Dart)
  * [Part 4 Maps, hashes in Dart](Part-4%3A-Maps-and-hashes-in-Dart)
  * [Part 5 Generics in Dart](Part-5%3A-Generics-in-Dart)
  * [Part 6 For loops in Dart](Part-6%3A-For-loops-in-Dart)
