@@ -19,7 +19,7 @@ Here are some features that Angular offers:
 
 Here are some features that Polymer offers:
 
-* <polymer-element> - convenient way to declare custom elements
+* \<polymer-element\> - convenient way to declare custom elements
 * widgets
 * polyfills for new web platform features
 * encapsulation for the DOM
