@@ -1,5 +1,7 @@
+http://redstonedart.org/2014/10/14/how-to-deploy-your-redstone-app-on-heroku
 
 http://blog.sethladd.com/2012/08/running-dart-in-cloud-with-heroku.html
+
 https://github.com/igrigorik/heroku-buildpack-dart
 
 https://dart-lang.github.io/server/codelab/
