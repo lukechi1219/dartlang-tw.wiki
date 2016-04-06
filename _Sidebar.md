@@ -21,3 +21,4 @@
 * [Dart on Rails (Redstone.dart)](Redstone.dart)
 * [HTTP Server](HTTP-Server)
 * [Angular and Polymer](Angular-and-Polymer)
+* [Google Angular Dart](How-Google-Uses-Angular-2-with-Dart)
