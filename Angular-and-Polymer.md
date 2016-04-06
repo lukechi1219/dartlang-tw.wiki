@@ -6,6 +6,8 @@ I get asked "Should I use Angular or Polymer?" a lot. My answer is, "Yes". That 
 
 Polymer excels at creating encapsulated custom elements. You can use those custom elements in any web app or web page, regardless if that app is built with Angular, Ember, etc. Angular excels at application engineering, with dependency injection, end-to-end testability, routing, and services.
 
+![img](https://github.com/lukechi1219/dartlang-tw/blob/master/images/Angular_Polymer.png)
+
 Here are some features that Angular offers:
 
 * directives - kind of like mixins or traits for DOM nodes
