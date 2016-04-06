@@ -1,3 +1,10 @@
+http://rails.ruby.tw/getting_started.html
+
+http://rails.ruby.tw/routing.html
+
+http://www.inside.com.tw/2015/01/27/how-i-finally-learned-to-build-stuff-with-rails
+
+
 https://dart-lang.github.io/server/codelab/
 
 A server-side microframework for the Dart platform  (similar to Ruby on Rails) <br/>
