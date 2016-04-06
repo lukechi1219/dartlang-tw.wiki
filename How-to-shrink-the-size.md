@@ -1,0 +1,1 @@
+source: http://blog.sethladd.com/2014/01/how-to-shrink-size-of-your-dart-app.html
