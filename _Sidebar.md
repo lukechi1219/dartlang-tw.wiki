@@ -2,6 +2,6 @@
 * [sample todomvc polymer 1](sample-todomvc-polymer-1)
 * [sample todomvc polymer 2](sample-todomvc-polymer-2)
 * [sample todomvc polymer 3](sample-todomvc-polymer-3)
-* [Part 5 Generics in Dart](Part-5:-Generics-in-Dart)
+* [Part 5 Generics in Dart](Part-5%3A-Generics-in-Dart)
 * [Dart on Rails (Redstone.dart)](Redstone.dart)
 * [HTTP Server](HTTP-Server)
