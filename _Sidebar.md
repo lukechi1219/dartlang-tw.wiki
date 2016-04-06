@@ -14,5 +14,6 @@
  * [Part 8 This is this](Part-8%3A-This-is-this-in-Dart)
  * [Part 9 Dart SDK Tour](Part-9%3A-Dart-SDK-Quick-Tour)
  * [Part 10 Numbers](Part-10%3A-Numbers-in-Dart)
+ * [Speed Up Dart App's Initial Load](Speed-Up-Your-Dart-App's-Initial-Load)
 * [Dart on Rails (Redstone.dart)](Redstone.dart)
 * [HTTP Server](HTTP-Server)
