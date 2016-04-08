@@ -5,7 +5,8 @@ http://blog.sethladd.com/2012/08/running-dart-in-cloud-with-heroku.html
 https://github.com/igrigorik/heroku-buildpack-dart
 
 /*<br/>
-import: Create the client API using the RPC generator. no need to use "pub global run rpc:generate"<br/>
+import: Create the client API using the RPC generator. <br/>
+no need to use "pub global run rpc:generate"<br/>
 just "pub run rpc:generate"<br/>
  */ <br/>
 https://dart-lang.github.io/server/codelab/
