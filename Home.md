@@ -22,6 +22,11 @@ http://vschart.com/compare/dart-programming-language/vs/ruby-on-rails
 
 ### resources
 
+https://dart.academy/easy-dart-js-interopt/ <br/>
+https://dart.academy/ <br/>
+https://www.youtube.com/watch?v=zbr-F9wVqgU <br/>
+http://geekonjava.blogspot.tw/2014/10/how-to-make-animated-moving-marker-on.html <br/>
+
 https://github.com/dart-lang/
 
 https://github.com/dart-lang/sdk
