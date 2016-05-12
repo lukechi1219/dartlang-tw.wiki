@@ -11,6 +11,10 @@ insure -> https://www.easy.insure/
 
 https://dart-lang.github.io/server/
 
+http://news.dartlang.org/2014/11/dart-on-google-cloud-platform.html
+
+http://news.dartlang.org/2016/04/dart-in-education-interview-with-prof.html
+
 http://blog.sethladd.com/2012/01/maps-and-hashes-in-dart.html
 
 http://blog.sethladd.com/2012/10/9-dart-myths-debunked.html
