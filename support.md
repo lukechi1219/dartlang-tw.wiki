@@ -1,6 +1,8 @@
 # Support and Community
 Track the Dart project and join the conversation in a variety of ways.
 
+https://www.dartlang.org/support/faq.html
+
 ## Join the conversation
 Dart is an open source project, and we look forward to hearing from you.
 
