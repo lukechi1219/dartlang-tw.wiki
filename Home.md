@@ -10,6 +10,14 @@ https://www.dartlang.org/
 
 https://github.com/dart-lang
 
+https://plus.google.com/+SethLadd
+
+http://blog.sethladd.com/2014/05/i-ported-javascript-app-to-dart-heres.html
+
+https://www.dartlang.org/guides/language/effective-dart/style
+
+http://blog.sethladd.com/2015/04/formatting-dart-code-before-every-git.html
+
 ## Who uses Dart
 http://www.dartlang.cc/community/who-uses-dart.html
 
