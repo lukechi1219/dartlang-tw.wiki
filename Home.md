@@ -2,6 +2,14 @@
 
 如果需要閱讀中文, 請點此連結 [by Google 翻譯](https://translate.googleusercontent.com/translate_c?depth=1&hl=zh-TW&rurl=translate.google.com.tw&sl=auto&tl=zh-TW&u=https://github.com/lukechi1219/dartlang-tw/wiki&usg=ALkJrhiFQ-AOSNgN8yS-n-e2A_TYz-eEtA)
 
+https://en.wikipedia.org/wiki/Dart_(programming_language)
+
+https://webdev.dartlang.org/
+
+https://www.dartlang.org/
+
+https://github.com/dart-lang
+
 ## Who uses Dart
 http://www.dartlang.cc/community/who-uses-dart.html
 
