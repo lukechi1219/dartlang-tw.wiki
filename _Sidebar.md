@@ -3,6 +3,8 @@
  * [todomvc polymer 1](sample-todomvc-polymer-1)
  * [todomvc polymer 2](sample-todomvc-polymer-2)
  * [todomvc polymer 3](sample-todomvc-polymer-3)
+* Tips
+ * [5 tips for the Dart & Polymer.dart Padawan](5-tips-for-the-Dart-&-Polymer.dart-Padawan)
 * Seth Ladd's in Dart 專欄
  * [Part 1 Variables](Part-1%3A-Variables-in-Dart)
  * [Part 2 Functions](Part-2%3A-Functions-in-Dart)
